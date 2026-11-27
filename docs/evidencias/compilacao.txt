@@ -1,0 +1,39 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24647 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------< br.com.viniciusribau:api-livros >-------------------
+[INFO] Building api-livros 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ api-livros ---
+[INFO] Deleting C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\springboot\api-livros\target
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ api-livros ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ api-livros ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 5 source files with javac [debug parameters release 25] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ api-livros ---
+[INFO] skip non existing resourceDirectory C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\springboot\api-livros\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ api-livros ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ api-livros ---
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ api-livros ---
+[INFO] Building jar: C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\springboot\api-livros\target\api-livros-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.2.0:repackage (repackage) @ api-livros ---
+[INFO] Replacing main artifact C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\springboot\api-livros\target\api-livros-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\springboot\api-livros\target\api-livros-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  15.421 s
+[INFO] Finished at: 2026-11-26T15:44:21-03:00
+[INFO] ------------------------------------------------------------------------
